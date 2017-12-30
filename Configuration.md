@@ -1,6 +1,6 @@
 After the first run TelegramControl generates a configuration.
 Default configuration:
-```
+```yml
 telegram:
   botToken: ''
   chatId: 0
